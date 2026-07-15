@@ -1,0 +1,2 @@
+direct_time_s,winograd_time_s,speedup_vs_direct,max_error,status,C_in,C_out,H,W,K,stride,pad
+0.000293398,0.000631213,0.464816,6.10352e-05,PASS,3,64,56,56,3,1,0

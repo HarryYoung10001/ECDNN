@@ -1,0 +1,3 @@
+method,params,avg_time_s,correct
+direct_convolution,"batch=1;height=56;width=56;in_channels=3;out_channels=64;kernel=3;stride=1;padding=0;output=54x54",0.010135,true
+im2col_gemm,"batch=1;height=56;width=56;in_channels=3;out_channels=64;kernel=3;stride=1;padding=0;output=54x54",0.003424,true

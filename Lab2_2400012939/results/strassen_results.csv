@@ -1,0 +1,4 @@
+size,naive_time_s,strassen_time_s,speedup,max_relative_error,status,threshold
+256,0.018359,0.00232701,7.88953,2.75139e-06,PASS,64
+512,0.153847,0.0201774,7.62473,5.62508e-06,PASS,64
+1024,4.89288,0.0959222,51.0088,1.31208e-05,PASS,64
